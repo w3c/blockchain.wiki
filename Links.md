@@ -10,7 +10,7 @@ This is an informal, unofficial wiki page for links relevant to planning for W3C
 
 * GitHub Repo: https://github.com/w3c/blockchain
 
-# Program Cmt Contributed Links:
+# Event Content and Format
 
 ## Interoperability Focus: Problems, Prospects and Potential Priorities:
 
@@ -23,3 +23,5 @@ This is an informal, unofficial wiki page for links relevant to planning for W3C
 * Relevant criteria: https://github.com/w3c/blockchain/blob/master/standards.md
 
 
+## Other Links
+ Have at it.
