@@ -23,18 +23,3 @@ This is an informal, unofficial wiki page for links relevant to planning for W3C
 * Relevant criteria: https://github.com/w3c/blockchain/blob/master/standards.md
 
 
-# Event Format: 
-
-
-**Contributions:**
-
-* Accept longer form position papers and other short statements as reflected by milestones on current event site:
-   - Email: If you want to participate, please send us a position statement at <team-blockchain-submission@w3.org>, by 27 May 2016. 
-   - URL: Submit paper: https://www.w3.org/2016/04/blockchain-workshop/#submit
-
-* Form-based input for attendees to share info about themselves and provide contributions about key topics and/or feedback on key questions:
-  - Link to draft form: [to be added here]
-
-**Facilitation:**
-
-To be added: 
