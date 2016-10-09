@@ -22,3 +22,4 @@
 * Blockchain use by the Music industry: https://medium.com/cuepoint/how-the-blockchain-can-change-the-music-industry-part-2-c1fa3bdfa848#.m462v6ppa (renato)
 * Things communicating within IoT (Marta)
 * Tracking data that's shared on the Web, and measure who's accessing it (Marta)
+* Clearing and settlement processing of digital ticket related services in passenger transportation service and logistics (Ian Shim)
