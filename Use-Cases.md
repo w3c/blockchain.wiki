@@ -23,3 +23,13 @@
 * Things communicating within IoT (Marta)
 * Tracking data that's shared on the Web, and measure who's accessing it (Marta)
 * Clearing and settlement processing of digital ticket related services in passenger transportation service and logistics (Ian Shim)
+
+### 6 Categories of Trust around personal data transactions (adrian)
+* __identifying the person__ that is the subject of the data,
+* __identifying the user__ requesting person's data,
+* recording and auditing the __authorization to release__ the person's data,
+* establishing the __authenticity of the data__ that is being released,
+* __paying__ the service that offered the personal data,
+* and auditing that the shared data was __used as expected__.
+
+Each of these six could be a different blockchain and a different standard.
