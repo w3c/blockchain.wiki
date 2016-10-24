@@ -33,3 +33,6 @@
 * and auditing that the shared data was __used as expected__.
 
 Each of these six could be a different blockchain and a different standard.
+
+## Use Cases posted by Erik Anderson of Bloomberg
+* https://github.com/w3c/blockchain/blob/gh-pages/use%20cases/blockchain_use_cases.md
